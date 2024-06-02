@@ -54,14 +54,11 @@ $$T_{GK}(B) = diag_{+1}(a_1, b_1, a_2, b_2, \ldots, a_{n-1}, b_{n-1}, a_n)$$
 $$\text{Сингулярная тройка } (\sigma, u, v) \text{ матрицы } \mathbf{B} \quad
 ||u|| = ||v|| = 1$$
 
-Взаимно однозначна с собственной парой $(\pm\sigma , q)$ матрицы $T_{GK}(B)$, при 
-$||q|| = 1$,
-$\sqrt{2} q = P_{ps}$
-$\begin{bmatrix}
-\mathbf{U} & \mathbf{U} \\
--\mathbf{V} & \mathbf{V}
-\end{bmatrix}.$
-$\begin{bmatrix}
+Взаимно однозначна с собственной парой 
+$$(\pm\sigma , q)$ \text{ матрицы } $T_{GK}(B)$, \text{ при } 
+||q|| = 1,
+\sqrt{2} q = P_{ps}
+\begin{bmatrix}
  u \\
  v
- \end{bmatrix}$
+ \end{bmatrix}$$
