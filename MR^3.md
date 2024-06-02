@@ -31,11 +31,12 @@ $$\begin{bmatrix}
 Если $\mathbf{B} = \mathbf{U} \Sigma \mathbf{V}^* $
 ,то $\mathbf{B}^* = \mathbf{V} \Sigma \mathbf{U}^*$
 Эти два равенства позволяют сделать следующее разложение:
+
 $$\begin{bmatrix}
 0 & \mathbf{B} \\
 \mathbf{B}^* & 0
-\end{bmatrix}
-= \mathbf{J} 
+\end{bmatrix} $$
+$$= \mathbf{J} 
 \begin{bmatrix}
 \Sigma & 0 \\
 0 & \Sigma
