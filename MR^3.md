@@ -28,5 +28,5 @@ $$\begin{bmatrix}
 \mathbf{B}^* & 0
 \end{bmatrix}$$
 
-Если $\mathbf{B} = \mathbf{U} \Sigma \mathbf{V}^*$ ,
-то  $\mathbf{B}^* = \mathbf{V} \Sigma \mathbf{U}^*$
+Если $\mathbf{B} = \mathbf{U} \Sigma \mathbf{V}^* ,
+то  \mathbf{B}^* = \mathbf{V} \Sigma \mathbf{U}^*$
