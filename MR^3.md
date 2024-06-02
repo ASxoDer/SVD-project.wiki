@@ -40,4 +40,10 @@ $$\begin{bmatrix}
 \begin{bmatrix}
 \Sigma & 0 \\
 0 & \Sigma
+\end{bmatrix}
+\Sigma^*
+при \mathbf{J} = 2^(-1/2)
+\begin{bmatrix}
+\mathbf{U} & \mathbf{U} \\
+-\mathbf{V} & \mathbf{V}
 \end{bmatrix}$$
