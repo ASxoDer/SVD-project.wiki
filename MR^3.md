@@ -52,4 +52,4 @@ $$\begin{bmatrix}
 $$T_{GK}(B) = diag_{+1}(a_1, b_1, a_2, b_2, \ldots, a_{n-1}, b_{n-1}, a_n)$$
 
 Между сингулярной тройкой ($\sigma$, u, v) принадлежашей \mathbf{B}
-$\left\left u = v = 1$
+$ \norm{u} = v = 1$
