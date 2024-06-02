@@ -42,7 +42,7 @@ $$\begin{bmatrix}
 0 & \Sigma
 \end{bmatrix}
 \Sigma^*
- при \mathbf{J} = 2^\frac{1}{2}
+ при \mathbf{J} = \frac{1}{\sqrt{2}}
 \begin{bmatrix}
 \mathbf{U} & \mathbf{U} \\
 -\mathbf{V} & \mathbf{V}
