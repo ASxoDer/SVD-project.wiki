@@ -25,5 +25,5 @@ $$\mathbf{B}^* \mathbf{B} = diag(a_1^2, a_2^2 + b_1^2, \ldots, a_n^2 + b_{n-1}^2
 
 $$\begin{bmatrix}
 0 & B \\
-B* & 0
+B^* & 0
 \end{bmatrix}$$
