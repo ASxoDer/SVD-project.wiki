@@ -59,6 +59,6 @@ $$(\pm\sigma , q) \text{ матрицы } T_{GK}(B), \text{ при }
 ||q|| = 1,
 \sqrt{2} q = P_{ps}
 \begin{bmatrix}
- u \\
- v
- \end{bmatrix}$$
+u \\
+v
+\end{bmatrix}$$
