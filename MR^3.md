@@ -48,4 +48,5 @@ $$\begin{bmatrix}
 -\mathbf{V} & \mathbf{V}
 \end{bmatrix}$$
 
-Пермутацией 
+Пермутацией это матрицы можно получить 
+$$ \mathbf{T}$$
