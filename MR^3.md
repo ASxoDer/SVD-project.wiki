@@ -61,4 +61,3 @@ $\begin{bmatrix}
  u \\
  v
  \end{bmatrix}$
-$ \begin{bmatrix} u \\ v \end{bmatrix}$
