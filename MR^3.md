@@ -27,3 +27,5 @@ $$\begin{bmatrix}
 0 & B \\
 B^* & 0
 \end{bmatrix}$$
+
+Если $\mathbf{B}$ = 
