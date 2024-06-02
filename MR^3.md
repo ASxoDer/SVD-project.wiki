@@ -47,3 +47,5 @@ $$\begin{bmatrix}
 \mathbf{U} & \mathbf{U} \\
 -\mathbf{V} & \mathbf{V}
 \end{bmatrix}$$
+
+Пермутацией 
