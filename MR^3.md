@@ -57,8 +57,4 @@ $$\text{Сингулярная тройка } (\sigma, u, v) \text{ матриц
 Взаимно однозначна с собственной парой 
 $$(\pm\sigma , q) \text{ матрицы } T_{GK}(B), \text{ при } 
 ||q|| = 1,
-\sqrt{2} q = P_{ps}
-\begin{bmatrix}
-u \\
-v
-\end{bmatrix}$$
+\sqrt{2} q = P_{ps}$$
