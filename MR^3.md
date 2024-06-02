@@ -49,4 +49,4 @@ $$\begin{bmatrix}
 \end{bmatrix}$$
 
 Пермутацией это матрицы можно получить матрицу Голуба-Кахана
-$$\mathbf{T}_GK = diag_{+1}(a_1, b_1, a_2, b_2, \ldots, a_{n-1}, b_{n-1}, a_n)$$
+$$ T_GK = diag_{+1}(a_1, b_1, a_2, b_2, \ldots, a_{n-1}, b_{n-1}, a_n)$$
