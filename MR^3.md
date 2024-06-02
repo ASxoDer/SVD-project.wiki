@@ -24,8 +24,8 @@ $$\mathbf{B}^* \mathbf{B} = diag(a_1^2, a_2^2 + b_1^2, \ldots, a_n^2 + b_{n-1}^2
 Имея бидиагональную матрицу $\mathbf{B}$ можно рассмотреть задачу нахождения нахождения сингулярных векторов на матрице 
 
 $$\begin{bmatrix}
-0 & B \\
-B^* & 0
+0 & \mathbf{B} \\
+\mathbf{B}^* & 0
 \end{bmatrix}$$
 
-Если $\mathbf{B}$ = 
+Если $\mathbf{B} = \mathbf{U} \Sigma \mathbf{V}^*$
